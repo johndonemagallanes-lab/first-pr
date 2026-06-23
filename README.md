@@ -6,7 +6,7 @@ A practice repository for shipping my first pull request.
 
 Clone the repo and open `hello.py` to see a simple greeting script.
 
-## Runing
+## Running
 
 ```bash
 python hello.py
